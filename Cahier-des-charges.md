@@ -9,14 +9,15 @@ Le but de cette application est de fournir un point de rencontre et d’échange
 * Titre, Donnée audio, date d’upload, taille du fichier, durée, auteur, catégorie
 * Liste de ceux qui aime ce sample
 
-## Utilisateur
+### Utilisateur
 * Nom, Prénom, Email, mot de passe, liste de sample
 * Image d’avatar modifiable
 * CRUD de samples
 * Téléchargement de samples
 * Recherche de samples par titre, catégorie ou auteur
 * Reçois une notification si quelqu’un aime un de ses samples
-**Nice-to-have **
+
+## Nice-to-have
 * Intégration d’une base de données de sample existante
 * Notification instantanée (sans rafraichissement)
 * Classer la liste de sample de l’utilisateur par catégorie
