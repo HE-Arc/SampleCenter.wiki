@@ -1,10 +1,10 @@
 **Introduction**
 Sample Center est une bibliothèque de samples où les utilisateurs peuvent ajouter leur samples et télécharger les samples d’autres utilisateurs. Un sample est un son généré ou un enregistrement d’un son généralement utiliser pour le bruitage d’une vidéo ou d’un film.
 
-**But **
+**But**
 Le but de cette application est de fournir un point de rencontre et d’échange pour les créateurs et utilisateur de samples
 
-**Must-have **
+**Must-have**
 * Samples (fichier audio)
 * Titre, Donnée audio, date d’upload, taille du fichier, durée, auteur, catégorie
 * Liste de ceux qui aime ce sample
